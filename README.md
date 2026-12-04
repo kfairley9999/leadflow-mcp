@@ -401,6 +401,10 @@ stryker.config.json mutation testing for src/domain
 
 Scripts: `dev`, `dev:http`, `build`, `start`, `start:http`, `seed`, `demo`, `test`, `test:coverage`, `test:e2e`, `test:mutate`, `lint`, `format`, `typecheck`, `deploy:cf`.
 
+## Tech stack
+
+TypeScript, Model Context Protocol SDK, Zod, Cloudflare Workers and D1. Tests: Vitest (plus Stryker mutation testing); ESLint.
+
 ## License
 
 [MIT](LICENSE). Copyright 2026 Kevin Fairley. Privacy: [PRIVACY.md](PRIVACY.md). To report a vulnerability, see [SECURITY.md](SECURITY.md).
